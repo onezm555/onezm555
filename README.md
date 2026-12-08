@@ -1,12 +1,12 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Korawit%20Saimor&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Korawit%20Saimor&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Integration%20and%20Automation&descAlignY=58&descSize=18" alt="banner" />
 </p>
 
 <!-- Typing text -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Korawit+(Golf);Full+Stack+Developer+%40+T.logical;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Clean%2C+readable%2C+maintainable+code" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Korawit+(Golf);Full+Stack+Developer+%40+T.logical;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Node-RED+%E2%80%A2+ERP+Integration+%E2%80%A2+Automation;Clean%2C+readable%2C+maintainable+code" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,9 +20,9 @@
 ## <img src="https://api.iconify.design/mdi/account-circle.svg?color=%234fc3f7" width="26" /> About Me
 
 - <img src="https://api.iconify.design/mdi/laptop.svg?color=%234fc3f7" width="18" /> **Full Stack Developer** at **T.logical Resolution Co., Ltd.** (2025 – Present)
-- <img src="https://api.iconify.design/mdi/web.svg?color=%234fc3f7" width="18" /> Build web and mobile apps with **React, Next.js, TypeScript** and **Flutter**
-- <img src="https://api.iconify.design/mdi/api.svg?color=%234fc3f7" width="18" /> Design APIs with **Prisma + MongoDB** and integrate data with the company **ERP** system
-- <img src="https://api.iconify.design/mdi/code-braces.svg?color=%234fc3f7" width="18" /> I care about clean, readable and maintainable code, and use AI tools to work faster
+- <img src="https://api.iconify.design/mdi/web.svg?color=%234fc3f7" width="18" /> Build web apps with **React, Next.js, TypeScript** and mobile apps with **Flutter**, from frontend and backend through to the database
+- <img src="https://api.iconify.design/mdi/sitemap.svg?color=%234fc3f7" width="18" /> Build **Node-RED** flows that connect systems and automate data exchange between internal apps, external APIs and the company **ERP**
+- <img src="https://api.iconify.design/mdi/code-braces.svg?color=%234fc3f7" width="18" /> I write clean, maintainable code, use AI tools to work faster and keep learning new technologies
 - <img src="https://api.iconify.design/mdi/school.svg?color=%234fc3f7" width="18" /> B.Sc. in Computer Science — **Chiang Rai Rajabhat University**
 - <img src="https://api.iconify.design/mdi/certificate.svg?color=%234fc3f7" width="18" /> **Google UX Design Professional Certificate** (Coursera, 2024)
 - <img src="https://api.iconify.design/mdi/email.svg?color=%234fc3f7" width="18" /> Reach me at **korawit.saimor@gmail.com**
@@ -40,7 +40,19 @@
 **Backend & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,prisma,mongodb&theme=dark" alt="backend" />
+  <img src="https://skillicons.dev/icons?i=nodejs,php,prisma,mongodb&theme=dark" alt="backend" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-0e75b6?style=for-the-badge&logo=swagger&logoColor=white" alt="REST API" />
+</p>
+
+**Integration & Automation**
+
+<p>
+  <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" alt="Node-RED" />
+  <img src="https://img.shields.io/badge/ERP%20Integration-2c5364?style=for-the-badge&logo=databricks&logoColor=white" alt="ERP Integration" />
+  <img src="https://img.shields.io/badge/JSON%20%2F%20Webhooks-203a43?style=for-the-badge&logo=json&logoColor=white" alt="JSON / Webhooks" />
 </p>
 
 **Tools**
@@ -53,11 +65,23 @@
 
 ## <img src="https://api.iconify.design/mdi/briefcase.svg?color=%234fc3f7" width="26" /> Experience
 
-| Period | Role | Company |
-|---|---|---|
-| 2025 – Present | **Full Stack Developer** | T.logical Resolution Co., Ltd. |
-| 2025 (4 months) | Software Developer Intern | T.logical Resolution Co., Ltd. |
-| 2024 (2 months) | Web Developer Intern | Jarvit Technology Co., Ltd. |
+### Full Stack Developer — T.logical Resolution Co., Ltd.
+`2025 – Present` · Full-time
+
+- Build full-stack web applications with **React, Next.js and TypeScript**, and maintain and improve production features with the team
+- Design APIs and connect them to **MongoDB** through **Prisma**
+- Build and maintain **Node-RED** flows that receive data from APIs, transform and validate it, and send it to the company **ERP**, so data moves between systems without manual work
+- Add error handling, logging and retries to the Node-RED flows so failed transfers can be found and fixed quickly
+
+### Software Developer Intern — T.logical Resolution Co., Ltd.
+`2025 · 4 months` · Internship
+
+- Built frontend and backend features on real team projects and learned the company's workflow, which led to a full-time offer
+
+### Web Developer Intern — Jarvit Technology Co., Ltd.
+`2024 · 2 months` · Internship
+
+- Practised web development fundamentals and teamwork, writing production-oriented code with the tools used in real projects
 
 ---
 
@@ -67,24 +91,7 @@
   <img src="https://img.shields.io/badge/onezm555-project__final-4fc3f7?style=for-the-badge&logo=github&logoColor=white" alt="project_final" />
 </a>
 
-**Expiry Item Storage System** (ระบบจัดเก็บสิ่งของหมดอายุ) — a management and notification system for items nearing their expiry date. Designed and built end to end, from the database schema to the user interface.
-
----
-
-## <img src="https://api.iconify.design/mdi/chart-bar.svg?color=%234fc3f7" width="26" /> GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=onezm555&theme=tokyonight" alt="profile details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=onezm555&theme=tokyonight" alt="stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=onezm555&theme=tokyonight" alt="languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=onezm555&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
+**Expiry Item Storage System** (ระบบจัดเก็บสิ่งของหมดอายุ) — tracks items nearing their expiry date and notifies users. Designed and built end to end, from the database schema to the UI.
 
 ---
 
